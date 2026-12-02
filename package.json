@@ -1,0 +1,15 @@
+{
+  "name": "servicenow-script-linter",
+  "version": "1.0.0",
+  "description": "Zero-dependency static checks for ServiceNow scripts (Business Rules, Client Scripts, Script Includes) to catch upgrade, performance, and security anti-patterns in pull requests.",
+  "bin": { "sn-lint": "src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js examples || true",
+    "lint:good": "node src/cli.js examples/good_before_br.js examples/good_client_script.js --fail-on warning"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["servicenow", "linter", "instance-scan", "code-review", "business-rules", "client-scripts", "devops"],
+  "author": "Gowthami Petakamsetti",
+  "license": "MIT"
+}
